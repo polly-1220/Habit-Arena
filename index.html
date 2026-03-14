@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="uk"> <!--задаємо українську мову для сторінки lang="uk"-->
+<head>
+    <meta charset="UTF-8"> <!-- Щоб український текст і всі символи відображались правильно -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Щоб сайт добре виглядав на телефонах і планшетах -->
+    <title>Habit Arena</title> <!--заголовок, який буде відображатися у вкладці браузера-->
+
+  
+    <link rel="stylesheet" href="styles/index.css">
+    <link rel="stylesheet" href="styles/general_styles.css"> 
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="wrapper">
+
+        <!--НАВІГАЦІЙНА ПАНЕЛЬКА-->
+        <header>
+            <nav class="navbar container">
+                <div class="align-box">
+                    <!--логотип-->
+                    <div class="navbar-logo">
+                        <img width="70" src="android-icon-foreground.png">
+                    </div>
+
+                    <!--пункти меню-->
+                    <div class="navbar-menu hidden">
+                        <a href="#section-1" class="navbar-menu-item menu-text navbar-menu-1">Головна</a>
+                        <a href="#section-2" class="navbar-menu-item menu-text">Про нас</a>
+                        <a href="#section-5" class="navbar-menu-item menu-text">Команда</a>
+                        <a href="#section-7" class="navbar-menu-item menu-text">FAQ</a>
+                    </div>
+                </div>
+                
+                <!--іконки відкривання та закривання меню, відображатиметься лише для малих екранів-->
+                <div class="navbar-icons">
+                    <img src="images/menu_icon.svg" alt="menu" class="menu-icon">
+                    <img src="images/close_icon.svg" alt="close" class="close-icon hide">
+                </div>
+            </nav>
+        </header>
+    
+        <!--ОСНОВНИЙ КОНТЕНТ САЙТУ-->
+        <main>
+
+            <!--СЕКЦІЯ 1-->
+            <div id="section-1"  class="section-1 container grid">
+                <!--слоган, підслоган та кнопка -->
+                <div class="span-6 responsive-align">
+                    <h1 class="slogan">Habit Arena - Перетвори свої щоденні справи на гру, у якій ти ростеш!</h1>
+                    <p class="sub-slogan">Наш додаток допомагає виконувати щоденні завдання, формувати корисні звички та бачити реальний прогрес. Виконуй завдання, отримуй досвід, ділись інсайтами та надихайся прогресом інших.
+                        Тут продуктивність — це не рутина, а захоплива подорож розвитку.</p>
+                    <a href="#section-6">
+                        <button id="btn-1" class="custom-button">Почати свій прогрес</button>
+                    </a>
+                </div>
+                <div class="span-6 image-center">
+                    <img src="main image-4.png" alt="image" class="responsive-image">
+                </div>
+            </div>
+
+            <!--СЕКЦІЯ 2 - ПРО НАС-->
+            <div id="section-2" class="container">
+
+                <!--Заголовок-->
+                <div class="grid">
+                    <h2 class="tittle span-8-start-3">Ми створили простий спосіб зробити саморозвиток цікавим</h2>
+                </div>
+
+                <div class="grid">
+                    <!--зображення-->
+                    <div class="span-6 image-center section-2-img">
+                        <img src="2026-03-14 14.48.31.jpg" alt="image" class="fit-image">
+                    </div>
+
+                    <!--картки-->
+                    <div class="span-6 section-2-cards-container">
+
+                        <!--Картка 1-->
+                         <div style="background-color: #4C5D70; color: white;" class="card-section-2 span-3 gaps-for-card">
+                            <p class="label-text custom-label">Плануй свій 
+                                день</p>
+                            <p  style="color: white;"  class="usual-text">Додавай щоденні завдання та формуй список справ, які допоможуть тобі ставати кращим кожного дня.</p>
+                        </div>
+
+                        <!--Картка 2-->
+                         <div class="card-section-2 span-3 gaps-for-card">
+                            <p class="label-text custom-label">Отримуй досвід за виконання</p>
+                            <p class="usual-text">Кожне виконане завдання приносить XP, підвищує рівень та показує твій прогрес.</p>
+                        </div>
+
+                        <!--Картка 3-->
+                         <div class="card-section-2 span-3 gaps-for-card">
+                            <p class="label-text custom-label">Ділись 
+                                інсайтами</p>
+                            <p class="usual-text">Після виконання завдання користувачі можуть записати короткий інсайт — що вони зрозуміли або відчули.</p>
+                        </div>
+
+                        <!--Картка 4-->
+                         <div  style="background-color: #4C5D70;"  class="card-section-2 span-3 gaps-for-card">
+                            <p class="label-text custom-label">Надихайся іншими</p>
+                            <p style="color: white;" class="usual-text">Стрічка спільноти показує прогрес інших людей та допомагає підтримувати мотивацію.</p>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+           
+            <!--СЕКЦІЯ 3 - Цінності (Мета та місія)-->
+            <div class="section-3-wrapper">
+                <div id="section-3" class="section-gap container">
+                
+                    <!--Заголовок-->
+                    <div>
+                        <h2 class="tittle">Наша мета та місія</h2>
+                    </div>
+
+                    <!--- карточки про мету та місію-->
+                    <div class="grid responsive-grid">
+
+                        <!--Картка №1-->
+                        <div style="background-color: #FBE5C0; color: white;" class="card-section-3 span-3">
+                            <img src="image_part_001 1.png" alt="image" class="responsive-image gap-40px">
+                            <p style="color:#4C5D70;" class="usual-text">Ми допомагаємо людям знаходити мотивацію для виконання щоденних справ.</p>
+                        </div>
+
+                        <!--Картка №2-->
+                        <div class="card-section-3 span-3">
+                            <img src="image_part_002 1.png" alt="image" class="responsive-image gap-40px">
+                            <p class="usual-text">Наш додаток створений для тих, хто хоче рости, навчатися та ставати кращим щодня.</p>
+                        </div>
+
+                        <!--Картка №3-->
+                        <div   style="background-color: #FBE5C0; color: white;" class="card-section-3 span-3">
+                            <img src="image_part_003 1.png" alt="image" class="responsive-image gap-40px">
+                            <p style="color: #4C5D70;" class="usual-text">Ми створюємо простір, де люди можуть ділитися досвідом та підтримувати одне одного.</p>
+                        </div>
+
+                        <!--Картка №4-->
+                        <div class="card-section-3 span-3">
+                            <img src="image_part_004 1.png" alt="image" class="responsive-image gap-40px">
+                            <p  class="usual-text">Ми віримо, що маленькі щоденні дії створюють великі зміни в житті.</p>
+                        </div>
+
+                    </div>
+
+                    <div class="usual-text grid additional-text">
+                        <p class="span-6-start-4">Ми будуємо платформу, яка допомагає людям не просто планувати справи, а створювати новий стиль життя — зростання, дисципліни та підтримки.</p>
+                    </div>
+                </div>
+
+            </div>
+            
+            <!--СЕКЦІЯ 4 - Факти-->
+            <div id="section-4" class="section-gap container">
+               
+                <!--Заголовок-->
+                <div class="grid">
+                    <h2 class="tittle span-6-start-4">Досягнення, факти, цифри</h2>
+                </div>
+
+                <!--картки - заголовки фактів-->
+                <div class="grid responsive-grid-large">
+                    
+                    <!--карткка 1-->
+                    <div class="span-3">
+                        <p class="card-tittle-section-4 accent-text">100%</p>
+                        <p class="card-content-section-4 usual-text">Користувачів бачать свій прогрес у виконанні завдань</p>
+                    </div>
+
+                    <!--картка 2-->
+                    <div class="span-3">
+                        <p class="card-tittle-section-4 accent-text">10 фідбеків</p>
+                        <p class="card-content-section-4 usual-text">Користувачі діляться досвідом виконання задач</p>
+                    </div>
+
+                    <!--картка 3-->
+                    <div class="span-3">
+                        <p class="card-tittle-section-4 accent-text">4,5/5 оцінка</p>
+                        <p class="card-content-section-4 usual-text">Середня оцінка зручності використання</p>
+                    </div>
+
+                    <!--картка 4-->
+                    <div class="span-3">
+                        <p class="card-tittle-section-4 accent-text">4 дні</p>
+                        <p class="card-content-section-4 usual-text">Створювався цей проєктбта має успішний результат</p>
+                    </div>
+
+                </div>
+            </div>
+            
+            <!--СЕКЦІЯ 5 - Команда-->
+            <div id="section-5" class="section-gap container">
+
+                <!--Заголовок-->
+                <div class="grid">
+                    <h2 class="tittle span-6-start-4">Наша команда</h2>
+                </div>
+
+                <!--картки учасників команди-->
+                <div class="grid responsive-grid">
+
+                    <!--Картка 1-->
+                    <div class="card-section-5 span-4">
+                        <img src="polina.png" alt="image" class="responsive-image">
+                        <p class="label-text gap-30px">Поліна Бондаренко</p>
+                        <p class="usual-text gap-16px">Front-end developer, designer</p>
+                    </div>
+
+                    <!--Картка 2-->
+                    <div class="card-section-5 span-4">
+                        <img src="main image-7.png" alt="image" class="responsive-image">
+                        <p class="label-text gap-30px">Загоровський Максим</p>
+                        <p class="usual-text gap-16px">Mobile-Developer, Designer</p>
+                    </div>
+
+                    <!--Картка 3-->
+                    <div class="card-section-5 span-4">
+                        <img src="main image-8.png" alt="image" class="responsive-image">
+                        <p class="label-text gap-30px">Торош Степан</p>
+                        <p class="usual-text gap-16px">Project manager
+                            Mobile-Developer</p>
+                    </div>
+                       
+                </div>
+            </div>
+
+            <!--СЕКЦІЯ 6 - Зв'зок (залишити за'явку ітд.)-->
+            <div id="section-6" class="section-6 section-gap">
+                <div class="container grid">
+                    <!--заголовок, текст, кнопка-->
+                    <div class="span-6 responsive-align">
+                        <h2 class="tittle">Почни змінювати свої звички вже сьогодні!</h2>
+                        <p class="usual-text-1">Щодня ми маємо десятки маленьких рішень: відкласти справу або зробити її. 
+                            Наш додаток допоможе зробити правильний вибір простішим.
+                            Створи свій список задач, виконуй їх, отримуй досвід та ділись інсайтами разом зі спільнотою.</p>
+                        <a href="https://vida-prod-webdev-app.s3.us-east-1.amazonaws.com/android-builds/310519663434223574/ae3da258-c46a-43dd-8a39-65bb43a74ff0/habit_arena-v1_0_1.apk?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAZV3A2ECZO4N7RSPW%2F20260314%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20260314T123944Z&X-Amz-Expires=604800&X-Amz-SignedHeaders=host&x-id=GetObject&X-Amz-Signature=9e3b64552fb002dfa58a9b79689e809503be1f847a708b727d2328d09c65bf58"><button id="btn-2" class="custom-button gap-60px">Спробувати додаток</button></a>
+                    </div>
+                    <div class="span-6">
+                        <img src="main image-9.png" alt="image" class="fit-image">
+                    </div>
+
+                </div>
+            </div>
+            
+            <!--СЕКЦІЯ 7 - FAQ-->
+            <div id="section-7" class="section-gap container">
+
+                <!--Заголовок-->
+                <div class="grid">
+                    <h2 class="tittle span-6-start-4">FAQ Відповіді на поширені питання</h2>
+                </div>
+
+                <!--Блоки питання-відповіді-->
+               <div class="faq-section grid">
+
+                    <!--блок 1-->
+                    <details class="span-10-start-2">
+                        <summary>
+                            <p class="faq-padding label-text">Для кого цей додаток?</p>
+                            <!-- якщо іконки стрілок будуть змінюватись то їх шляхи також потрібно буде змінити у файлі main.js-->
+                            <div class="arrow-padding image-align">
+                                <img class="arrow-icon responsive-image" src="images/arrow.svg" alt="стрілка">
+                            </div>
+                        </summary>
+                        <p class="opened-content usual-text">Цей додаток створений для людей, які хочуть покращити свою продуктивність, сформувати корисні звички та бачити реальний прогрес у щоденному житті.</p>
+                    </details>
+
+                    <!--блок 2-->
+                    <details class="span-10-start-2">
+                        <summary>
+                            <p class="faq-padding label-text">Чим цей додаток відрізняється від звичайних трекерів задач?</p>
+                            <!-- якщо іконки стрілок будуть змінюватись то їх шляхи також потрібно буде змінити у файлі main.js-->
+                            <div class="arrow-padding image-align">
+                                <img class="arrow-icon responsive-image" src="images/arrow.svg" alt="стрілка">
+                            </div>
+                        </summary>
+                        <p class="opened-content usual-text">Ми поєднуємо планування завдань з гейміфікацією, системою досвіду та соціальною взаємодією. Користувачі не просто відмічають задачі — вони бачать свій розвиток та діляться інсайтами з іншими.</p>
+                    </details>
+
+                    <!--блок 3-->
+                    <details class="span-10-start-2">
+                        <summary>
+                            <p class="faq-padding label-text">Чи можна користуватися додатком щодня?</p>
+                            <!-- якщо іконки стрілок будуть змінюватись то їх шляхи також потрібно буде змінити у файлі main.js-->
+                            <div class="arrow-padding image-align">
+                                <img class="arrow-icon responsive-image" src="images/arrow.svg" alt="стрілка">
+                            </div>
+                        </summary>
+                        <p class="opened-content usual-text">Так. Додаток створений саме для щоденного використання. Ви можете планувати свій день, виконувати завдання та відстежувати свій прогрес протягом часу.</p>
+                    </details>
+
+                </div>
+            </div>
+
+        </main>
+        
+        <!--ФУТЕР ІЗ КОНТАКТНОЮ ІНФОЮ-->
+        <footer class="section-gap">
+            <div class="container">
+                <p class="usual-text gap-20px"><span class="usual-text-bold">tel:</span>+380 (098) 722 62 06</p>
+                <p class="usual-text gap-20px"><span class="usual-text-bold">e-mail:</span>habit.arena@ai.games</p>
+                <p class="usual-text gap-20px"><span class="usual-text-bold">location:</span>Kyiv, Ukraine</p>
+            </div>
+            <div class="small-text container center-footer">
+                Habit Arena. All rights reserved ©
+            </div>
+        </footer>
+
+    </div>
+</body>
+
+
+
+</html>
